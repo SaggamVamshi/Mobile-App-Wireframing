@@ -17,3 +17,6 @@ This project is a mobile app UI design created using Figma.
 
 ## Author
 Saggam Vamshi
+
+## Live Prototype
+[Click here to view the prototype](https://www.figma.com/design/GjZ2UFiE0fzVq3pgRZOeQ6/Untitled?node-id=0-1&t=BNyBiwaBx18GoBvy-1)
